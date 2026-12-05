@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Romain Bigey — Kinésithérapeute, Thérapie Manuelle & IKINESIS à Perpignan</title>
+  <meta name="description" content="Cabinet de kinésithérapie, thérapie manuelle, bilan biomécanique IKINESIS et réathlétisation à Perpignan (4 Rue Charles Fabry). Prise en charge individuelle avec application patient dédiée." />
+  
+  <!-- Typographie éditoriale & moderne -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            linen: '#FAF9F6',
+            sand: '#F2EFE9',
+            slateInk: '#162120',
+            slateMuted: '#52605E',
+            sage: '#1E4D45',
+            sageLight: '#E8F0EE',
+            goldAccent: '#B5945B',
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            serif: ['"Newsreader"', 'serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      background-color: #FAF9F6;
+      color: #162120;
+      -webkit-font-smoothing: antialiased;
+    }
+    .font-editorial {
+      font-family: 'Newsreader', serif;
+    }
+    .glass-nav {
+      background: rgba(250, 249, 246, 0.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+  </style>
+</head>
+<body class="selection:bg-sage selection:text-white">
+
+  <!-- NAVIGATION ÉPURÉE -->
+  <header class="fixed top-0 inset-x-0 z-50 glass-nav border-b border-stone-200/70">
+    <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+      <a href="#" class="flex flex-col">
+        <span class="text-lg font-semibold tracking-tight text-slateInk">Romain Bigey</span>
+        <span class="text-[11px] uppercase tracking-[0.18em] text-slateMuted">Kinésithérapie • Perpignan</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slateMuted">
+        <a href="#presentation" class="hover:text-sage transition-colors">Présentation</a>
+        <a href="#pour-qui" class="hover:text-sage transition-colors">Pour qui ?</a>
+        <a href="#ikinesis-app" class="hover:text-sage transition-colors">IKINESIS & Suivi</a>
+        <a href="#honoraires" class="hover:text-sage transition-colors">Séances & Tarifs</a>
+        <a href="#infos" class="hover:text-sage transition-colors">Cabinet</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="https://www.doctolib.fr/masseur-kinesitherapeute/perpignan/romain-bigey" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 bg-sage hover:bg-slateInk text-white text-sm font-medium px-5 py-2.5 rounded-full transition-all shadow-sm">
+          <span>Prendre RDV</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="pt-36 pb-24 md:pt-44 md:pb-32 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-sand border border-stone-200/80 text-xs font-medium tracking-wide text-sage mb-8">
+          <span class="w-1.5 h-1.5 rounded-full bg-sage"></span>
+          Cabinet de Kinésithérapie & Thérapie Manuelle • Perpignan
+        </div>
+
+        <h1 class="text-4xl sm:text-5xl md:text-6xl font-semibold tracking-tight text-slateInk leading-[1.12]">
+          Une prise en charge <span class="font-editorial italic font-normal text-sage">précise, mesurée</span> et entièrement dédiée.
+        </h1>
+
+        <p class="mt-7 text-lg md:text-xl text-slateMuted font-light leading-relaxed max-w-2xl">
+          Séances individuelles au cabinet à Perpignan ou à domicile. J’associe l’analyse biomécanique par capteurs <strong class="font-medium text-slateInk">IKINESIS</strong>, la <strong class="font-medium text-slateInk">thérapie manuelle</strong> et un <strong class="font-medium text-slateInk">suivi connecté</strong> avec messagerie directe pour un rétablissement durable.
+        </p>
+
+        <div class="mt-10 flex flex-wrap items-center gap-4">
+          <a href="https://www.doctolib.fr/masseur-kinesitherapeute/perpignan/romain-bigey" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center justify-center gap-2.5 bg-sage hover:bg-slateInk text-white font-medium px-7 py-4 rounded-full transition-all shadow-sm">
+            <span>Réserver sur Doctolib</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </a>
+          <a href="#honoraires"
+             class="inline-flex items-center justify-center px-7 py-4 rounded-full border border-stone-300 hover:border-slateInk text-slateInk font-medium transition-colors">
+            Découvrir les séances
+          </a>
+        </div>
+      </div>
+
+      <!-- 3 PILIERS DE LA MÉTHODE -->
+      <div class="mt-20 pt-12 border-t border-stone-200/80 grid grid-cols-1 md:grid-cols-3 gap-10">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-[0.18em] text-goldAccent">01 • Objectiver</span>
+          <h2 class="mt-2 text-lg font-semibold text-slateInk">Bilan biomécanique IKINESIS</h2>
+          <p class="mt-2 text-sm text-slateMuted leading-relaxed">
+            Analyse précise de la posture, de la marche, de la course et des appuis grâce aux capteurs 3D pour identifier l’origine réelle de vos douleurs.
+          </p>
+        </div>
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-[0.18em] text-goldAccent">02 • Libérer</span>
+          <h2 class="mt-2 text-lg font-semibold text-slateInk">Thérapie manuelle globale</h2>
+          <p class="mt-2 text-sm text-slateMuted leading-relaxed">
+            Travail manuel ciblé sur les restrictions articulaires, musculaires et tissulaires pour restaurer votre mobilité sans contrainte.
+          </p>
+        </div>
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-[0.18em] text-goldAccent">03 • Pérenniser</span>
+          <h2 class="mt-2 text-lg font-semibold text-slateInk">Application & messagerie directe</h2>
+          <p class="mt-2 text-sm text-slateMuted leading-relaxed">
+            Accès à votre profil complet, votre bilan, vos exercices en vidéo et une messagerie directe avec moi entre vos séances.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRÉSENTATION & PARCOURS (PHOTO 1 : PORTRAIT) -->
+  <section id="presentation" class="py-24 px-6 bg-sand/70 border-y border-stone-200/70">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+      
+      <!-- Photo 1 : Portrait -->
+      <div class="lg:col-span-5">
+        <div class="rounded-2xl overflow-hidden bg-stone-200 shadow-sm border border-stone-200/80">
+          <img src="photo1.jpg" alt="Romain Bigey, Masseur-Kinésithérapeute à Perpignan"
+               class="w-full h-auto block"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div style="display:none;" class="w-full py-16 flex-col items-center justify-center p-6 text-center bg-sand text-slateMuted">
+            <span class="text-xs uppercase tracking-widest text-sage font-semibold">Photo 1 • photo1.jpg</span>
+            <p class="mt-2 text-xs">Enregistrez votre portrait sous le nom <strong>photo1.jpg</strong></p>
+          </div>
+        </div>
+        <p class="mt-3 text-xs text-slateMuted">
+          Romain Bigey • Masseur-Kinésithérapeute D.E.
+        </p>
+      </div>
+
+      <!-- Texte éditorial -->
+      <div class="lg:col-span-7">
+        <span class="text-xs font-semibold uppercase tracking-[0.18em] text-sage">Votre praticien • Perpignan</span>
+        <h2 class="mt-3 text-3xl md:text-4xl font-semibold tracking-tight text-slateInk leading-tight">
+          L’exigence du haut niveau au service de <span class="font-editorial italic font-normal text-sage">chaque patient</span>
+        </h2>
+
+        <p class="mt-6 text-base text-slateMuted leading-relaxed">
+          Masseur-Kinésithérapeute diplômé d’État (2021) et actuellement en 4<sup>e</sup> année d’ostéopathie, j’accompagne au quotidien les équipes de France de Water-Polo (FFN) ainsi que des nageurs de haut niveau.
+        </p>
+        <p class="mt-4 text-base text-slateMuted leading-relaxed">
+          Cette expérience du sport d’élite guide ma pratique au cabinet à Perpignan : prendre le temps d’écouter, mesurer objectivement le mouvement et construire une prise en charge sur mesure — que vous souhaitiez soulager une douleur du quotidien, reprendre une activité physique ou optimiser vos performances.
+        </p>
+
+        <div class="mt-10 grid grid-cols-3 gap-6 pt-8 border-t border-stone-300/70">
+          <div>
+            <p class="text-xl md:text-2xl font-semibold text-slateInk">D.E. 2021</p>
+            <p class="mt-1 text-xs text-slateMuted">Masseur-Kinésithérapeute</p>
+          </div>
+          <div>
+            <p class="text-xl md:text-2xl font-semibold text-slateInk">4<sup>e</sup> année</p>
+            <p class="mt-1 text-xs text-slateMuted">Études d’Ostéopathie</p>
+          </div>
+          <div>
+            <p class="text-xl md:text-2xl font-semibold text-slateInk">FFN</p>
+            <p class="mt-1 text-xs text-slateMuted">Kiné Équipe de France</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- POUR QUI ? (3 PROFILS + PHOTOS 2, 3, 4) -->
+  <section id="pour-qui" class="py-24 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="max-w-3xl">
+        <span class="text-xs font-semibold uppercase tracking-[0.18em] text-sage">Accompagnement sur mesure</span>
+        <h2 class="mt-3 text-3xl md:text-4xl font-semibold tracking-tight text-slateInk">
+          Une prise en charge adaptée à <span class="font-editorial italic font-normal text-sage">votre rythme</span>
+        </h2>
+        <p class="mt-5 text-base md:text-lg text-slateMuted leading-relaxed">
+          Parce que chaque corps compense différemment, nous croisons l’analyse biomécanique IKINESIS avec un travail manuel précis et une rééducation ciblée afin d’agir directement sur la cause de vos douleurs.
+        </p>
+      </div>
+
+      <!-- 3 Cartes Profils avec vos photos intactes -->
+      <div class="mt-14 grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+        
+        <!-- Profil 1 : Pour tout le monde (Photo 2 : Manipulation assise) -->
+        <article class="bg-white rounded-2xl overflow-hidden border border-stone-200/80 shadow-sm flex flex-col">
+          <div class="bg-stone-100">
+            <img src="photo2.jpg"
+                 alt="Thérapie manuelle sur patient assis"
+                 class="w-full h-auto block"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div style="display:none;" class="w-full py-16 flex-col items-center justify-center p-6 text-center bg-sand text-slateMuted">
+              <span class="text-xs uppercase tracking-widest text-sage font-semibold">Photo 2 • photo2.jpg</span>
+              <p class="mt-2 text-xs">Enregistrez la photo manipulation assise sous <strong>photo2.jpg</strong></p>
+            </div>
+          </div>
+          <div class="p-7 flex-1 flex flex-col">
+            <span class="text-xs font-semibold uppercase tracking-wider text-sage">Mobilité & Quotidien</span>
+            <h3 class="mt-2 text-xl font-semibold text-slateInk">Pour tout le monde</h3>
+            <p class="mt-3 text-sm text-slateMuted leading-relaxed">
+              Douleurs cervicales ou lombaires, raideurs articulaires, troubles posturaux, perte d’équilibre ou maintien de l’autonomie : retrouver confort, aisance et confiance dans vos gestes de tous les jours, à tout âge.
+            </p>
+          </div>
+        </article>
+
+        <!-- Profil 2 : Sportif Amateur (Photo 3 : Soin sur membre inférieur) -->
+        <article class="bg-white rounded-2xl overflow-hidden border border-stone-200/80 shadow-sm flex flex-col">
+          <div class="bg-stone-100">
+            <img src="photo3.jpg"
+                 alt="Soin manuel du membre inférieur"
+                 class="w-full h-auto block"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div style="display:none;" class="w-full py-16 flex-col items-center justify-center p-6 text-center bg-sand text-slateMuted">
+              <span class="text-xs uppercase tracking-widest text-sage font-semibold">Photo 3 • photo3.jpg</span>
+              <p class="mt-2 text-xs">Enregistrez la photo soin sur jambe sous <strong>photo3.jpg</strong></p>
+            </div>
+          </div>
+          <div class="p-7 flex-1 flex flex-col">
+            <span class="text-xs font-semibold uppercase tracking-wider text-sage">Reprise & Prévention</span>
+            <h3 class="mt-2 text-xl font-semibold text-slateInk">Sportif Amateur</h3>
+            <p class="mt-3 text-sm text-slateMuted leading-relaxed">
+              Course à pied, rugby, tennis, trail ou fitness : traiter une blessure, corriger les déséquilibres biomécaniques et sécuriser votre reprise sportive en limitant les risques de récidive.
+            </p>
+          </div>
+        </article>
+
+        <!-- Profil 3 : Sportif de Haut Niveau (Photo 4 : Portrait bord de bassin) -->
+        <article class="bg-white rounded-2xl overflow-hidden border border-stone-200/80 shadow-sm flex flex-col">
+          <div class="bg-stone-100">
+            <img src="photo4.jpg"
+                 alt="Romain Bigey en tenue FFN au bord du bassin"
+                 class="w-full h-auto block"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div style="display:none;" class="w-full py-16 flex-col items-center justify-center p-6 text-center bg-sand text-slateMuted">
+              <span class="text-xs uppercase tracking-widest text-sage font-semibold">Photo 4 • photo4.jpg</span>
+              <p class="mt-2 text-xs">Enregistrez la photo portrait FFN sous <strong>photo4.jpg</strong></p>
+            </div>
+          </div>
+          <div class="p-7 flex-1 flex flex-col">
+            <span class="text-xs font-semibold uppercase tracking-wider text-sage">Performance & Récupération</span>
+            <h3 class="mt-2 text-xl font-semibold text-slateInk">Sportif de Haut Niveau</h3>
+            <p class="mt-3 text-sm text-slateMuted leading-relaxed">
+              Suivi individuel exigeant inspiré des protocoles fédéraux : évaluation objective de la charge et des asymétries, récupération accélérée et accompagnement en période de compétition.
+            </p>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- GALERIE TERRAIN & ÉQUIPES DE FRANCE (PHOTOS 5, 6, 7 SANS MODIFICATION) -->
+      <div class="mt-20 pt-16 border-t border-stone-200/80">
+        <div class="max-w-2xl mb-10">
+          <span class="text-xs font-semibold uppercase tracking-[0.18em] text-sage">Sur le terrain • FFN & INSEP</span>
+          <h3 class="mt-2 text-2xl md:text-3xl font-semibold tracking-tight text-slateInk">
+            Au plus près des sportifs et des compétitions internationales
+          </h3>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-start">
+          <!-- Photo 5 : INSEP -->
+          <figure class="bg-white rounded-2xl overflow-hidden border border-stone-200/80 shadow-sm">
+            <img src="photo5.jpg" alt="Équipe et staff à l'INSEP"
+                 class="w-full h-auto block"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div style="display:none;" class="w-full py-12 flex-col items-center justify-center p-4 text-center bg-sand text-slateMuted">
+              <span class="text-xs font-semibold text-sage">Photo 5 • photo5.jpg (INSEP)</span>
+            </div>
+            <figcaption class="p-4 text-xs text-slateMuted">Stage de préparation • INSEP</figcaption>
+          </figure>
+
+          <!-- Photo 6 : Championnat U20 Varna -->
+          <figure class="bg-white rounded-2xl overflow-hidden border border-stone-200/80 shadow-sm">
+            <img src="photo6.jpg" alt="Équipe de France Water-Polo U20 Elite Varna"
+                 class="w-full h-auto block"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div style="display:none;" class="w-full py-12 flex-col items-center justify-center p-4 text-center bg-sand text-slateMuted">
+              <span class="text-xs font-semibold text-sage">Photo 6 • photo6.jpg (Varna)</span>
+            </div>
+            <figcaption class="p-4 text-xs text-slateMuted">Championnats d’Europe U20 • Équipe de France</figcaption>
+          </figure>
+
+          <!-- Photo 7 : Temps mort au bord du bassin -->
+          <figure class="bg-white rounded-2xl overflow-hidden border border-stone-200/80 shadow-sm">
+            <img src="photo7.jpg" alt="Suivi en match au bord du bassin"
+                 class="w-full h-auto block"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div style="display:none;" class="w-full py-12 flex-col items-center justify-center p-4 text-center bg-sand text-slateMuted">
+              <span class="text-xs font-semibold text-sage">Photo 7 • photo7.jpg (Match)</span>
+            </div>
+            <figcaption class="p-4 text-xs text-slateMuted">Accompagnement terrain en compétition</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECHNOLOGIE IKINESIS & APPLICATION PATIENT CONNECTÉE -->
+  <section id="ikinesis-app" class="py-24 px-6 bg-slateInk text-white">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      
+      <div class="lg:col-span-6">
+        <span class="text-xs font-semibold uppercase tracking-[0.18em] text-goldAccent">Technologie & Suivi Connecté</span>
+        <h2 class="mt-3 text-3xl md:text-4xl font-semibold tracking-tight leading-tight">
+          Votre bilan IKINESIS et <span class="font-editorial italic font-normal text-emerald-300">votre praticien dans votre poche</span>
+        </h2>
+        <p class="mt-5 text-stone-300 text-base leading-relaxed">
+          Au cabinet, les capteurs inertiels <strong class="text-white font-medium">IKINESIS</strong> mesurent en temps réel votre posture, votre marche, votre course et vos sauts. Dès la fin de la séance, l’ensemble de vos données est synchronisé sur votre <strong class="text-white font-medium">application patient dédiée</strong>.
+        </p>
+
+        <ul class="mt-8 space-y-5">
+          <li class="flex items-start gap-4">
+            <span class="w-8 h-8 rounded-full bg-white/10 text-emerald-300 flex items-center justify-center shrink-0 mt-0.5 text-sm font-semibold">1</span>
+            <div>
+              <h3 class="font-semibold text-white">Profil patient & résultats du bilan</h3>
+              <p class="text-sm text-stone-300 mt-1">Retrouvez vos courbes d’analyse, vos points d’amélioration et l’évolution de vos bilans au fil des séances.</p>
+            </div>
+          </li>
+          <li class="flex items-start gap-4">
+            <span class="w-8 h-8 rounded-full bg-white/10 text-emerald-300 flex items-center justify-center shrink-0 mt-0.5 text-sm font-semibold">2</span>
+            <div>
+              <h3 class="font-semibold text-white">Programme d’exercices personnalisé</h3>
+              <p class="text-sm text-stone-300 mt-1">Vos exercices ciblés en vidéo avec consignes précises, séries et répétitions adaptées à votre progression.</p>
+            </div>
+          </li>
+          <li class="flex items-start gap-4">
+            <span class="w-8 h-8 rounded-full bg-emerald-400/20 text-emerald-300 flex items-center justify-center shrink-0 mt-0.5 text-sm font-semibold">3</span>
+            <div>
+              <h3 class="font-semibold text-white">Messagerie directe avec Romain Bigey</h3>
+              <p class="text-sm text-stone-300 mt-1">Une question sur un exercice, une sensation après une séance ou un doute entre deux rendez-vous ? Échangez directement avec moi via l’application.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Aperçu visuel de l'Application Patient -->
+      <div class="lg:col-span-6">
+        <div class="bg-white/5 border border-white/10 rounded-3xl p-7 sm:p-9 backdrop-blur-sm">
+          <div class="flex items-center justify-between pb-5 border-b border-white/10">
+            <div>
+              <p class="text-xs uppercase tracking-widest text-emerald-300 font-semibold">Espace Patient • IKINESIS</p>
+              <p class="text-lg font-semibold text-white mt-0.5">Suivi & Messagerie Directe</p>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-emerald-400/15 text-emerald-300 text-xs font-medium">Inclus avec le bilan</span>
+          </div>
+
+          <div class="mt-6 space-y-4">
+            <div class="p-4 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-between">
+              <div>
+                <p class="text-xs text-stone-400">Mon Bilan Biomécanique</p>
+                <p class="text-sm font-medium text-white mt-0.5">Analyse posturale, marche & appuis 3D</p>
+              </div>
+              <span class="text-xs text-emerald-300 font-medium">Synchronisé ✓</span>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-between">
+              <div>
+                <p class="text-xs text-stone-400">Mon Protocole d’Exercices</p>
+                <p class="text-sm font-medium text-white mt-0.5">Vidéos guidées & suivi de progression</p>
+              </div>
+              <span class="text-xs text-emerald-300 font-medium">Sur mesure ✓</span>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-sage/60 border border-emerald-400/30">
+              <div class="flex items-center justify-between">
+                <p class="text-xs font-semibold uppercase tracking-wider text-emerald-200">Messagerie directe</p>
+                <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+              </div>
+              <p class="text-sm text-white mt-2 leading-relaxed">
+                « Un lien direct avec votre praticien entre chaque séance pour ajuster vos exercices et répondre à vos questions en cas de besoin. »
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SÉANCES & HONORAIRES -->
+  <section id="honoraires" class="py-24 px-6">
+    <div class="max-w-5xl mx-auto">
+      <div class="max-w-2xl">
+        <span class="text-xs font-semibold uppercase tracking-[0.18em] text-sage">Consultations & Tarifs</span>
+        <h2 class="mt-3 text-3xl md:text-4xl font-semibold tracking-tight text-slateInk">
+          Des séances individuelles <span class="font-editorial italic font-normal text-sage">claires et transparentes</span>
+        </h2>
+        <p class="mt-4 text-base text-slateMuted leading-relaxed">
+          Chaque rendez-vous est strictement individuel, sans chevauchement de patients, afin de garantir une qualité d’écoute et de soin optimale.
+        </p>
+      </div>
+
+      <!-- Liste des 5 formules -->
+      <div class="mt-14 space-y-5">
+
+        <!-- Formule 1 -->
+        <div class="bg-white rounded-2xl p-7 md:p-8 border border-stone-200/90 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div class="max-w-2xl">
+            <div class="flex flex-wrap items-center gap-2.5">
+              <span class="text-xs font-semibold uppercase tracking-wider px-2.5 py-1 rounded-md bg-sageLight text-sage">01 • Pour tous</span>
+              <span class="text-xs font-medium text-slateMuted">Durée : 1h00</span>
+            </div>
+            <h3 class="mt-3 text-xl font-semibold text-slateInk">
+              Bilan complet postural et fonctionnel avec IKINESIS
+            </h3>
+            <p class="mt-2 text-sm text-slateMuted leading-relaxed">
+              Analyse par capteurs IKINESIS, bilan fonctionnel complet sur table, initiation du traitement, mise en place du protocole adapté et personnalisé ainsi que du suivi sur l’application dédiée (avec messagerie directe).
+            </p>
+          </div>
+          <div class="flex md:flex-col items-center md:items-end justify-between border-t md:border-t-0 pt-4 md:pt-0 border-stone-100 shrink-0">
+            <span class="text-3xl font-semibold text-slateInk">80 €</span>
+            <a href="https://www.doctolib.fr/masseur-kinesitherapeute/perpignan/romain-bigey" target="_blank" rel="noopener noreferrer"
+               class="mt-0 md:mt-3 text-sm font-medium text-sage hover:text-slateInk underline underline-offset-4">
+              Réserver →
+            </a>
+          </div>
+        </div>
+
+        <!-- Formule 2 -->
+        <div class="bg-white rounded-2xl p-7 md:p-8 border border-stone-200/90 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div class="max-w-2xl">
+            <div class="flex flex-wrap items-center gap-2.5">
+              <span class="text-xs font-semibold uppercase tracking-wider px-2.5 py-1 rounded-md bg-sageLight text-sage">02 • Sportif amateur ou haut niveau</span>
+              <span class="text-xs font-medium text-slateMuted">Durée : 1h00</span>
+            </div>
+            <h3 class="mt-3 text-xl font-semibold text-slateInk">
+              Bilan complet reprise du sport & prévention
+            </h3>
+            <p class="mt-2 text-sm text-slateMuted leading-relaxed">
+              Évaluation complète avant reprise du sport et/ou en prévention pour limiter les éventuelles compensations, les récidives et d’autres potentielles lésions, afin d’envisager un retour sereinement. Protocoles et suivi adapté et personnalisé également via l’application.
+            </p>
+          </div>
+          <div class="flex md:flex-col items-center md:items-end justify-between border-t md:border-t-0 pt-4 md:pt-0 border-stone-100 shrink-0">
+            <span class="text-3xl font-semibold text-slateInk">80 €</span>
+            <a href="https://www.doctolib.fr/masseur-kinesitherapeute/perpignan/romain-bigey" target="_blank" rel="noopener noreferrer"
+               class="mt-0 md:mt-3 text-sm font-medium text-sage hover:text-slateInk underline underline-offset-4">
+              Réserver →
+            </a>
+          </div>
+        </div>
+
+        <!-- Formule 3 -->
+        <div class="bg-white rounded-2xl p-7 md:p-8 border border-stone-200/90 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div class="max-w-2xl">
+            <div class="flex flex-wrap items-center gap-2.5">
+              <span class="text-xs font-semibold uppercase tracking-wider px-2.5 py-1 rounded-md bg-sand text-slateInk">03 • Sans capteurs IKINESIS</span>
+              <span class="text-xs font-medium text-slateMuted">Durée : 45 min</span>
+            </div>
+            <h3 class="mt-3 text-xl font-semibold text-slateInk">
+              Séance de thérapie manuelle globale
+            </h3>
+            <p class="mt-2 text-sm text-slateMuted leading-relaxed">
+              Pour les patients désirant une séance de thérapie manuelle simple sans bilan IKINESIS. Prise en charge de tout le corps dans sa globalité en fonction de la pathologie, entièrement adaptée à chacun.
+            </p>
+          </div>
+          <div class="flex md:flex-col items-center md:items-end justify-between border-t md:border-t-0 pt-4 md:pt-0 border-stone-100 shrink-0">
+            <span class="text-3xl font-semibold text-slateInk">55 €</span>
+            <a href="https://www.doctolib.fr/masseur-kinesitherapeute/perpignan/romain-bigey" target="_blank" rel="noopener noreferrer"
+               class="mt-0 md:mt-3 text-sm font-medium text-sage hover:text-slateInk underline underline-offset-4">
+              Réserver →
+            </a>
+          </div>
+        </div>
+
+        <!-- Formules 4 & 5 côte à côte -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <!-- Formule 4 -->
+          <div class="bg-white rounded-2xl p-7 border border-stone-200/90 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-semibold uppercase tracking-wider px-2.5 py-1 rounded-md bg-sand text-slateInk">04 • Suivi</span>
+                <span class="text-xs font-medium text-slateMuted">30 min</span>
+              </div>
+              <h3 class="mt-3 text-xl font-semibold text-slateInk">Séance de suivi</h3>
+              <p class="mt-2 text-sm text-slateMuted leading-relaxed">
+                Thérapie manuelle ciblée ou séance de réathlétisation pour accompagner votre progression.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-stone-100 flex items-center justify-between">
+              <span class="text-2xl font-semibold text-slateInk">35 €</span>
+              <a href="https://www.doctolib.fr/masseur-kinesitherapeute/perpignan/romain-bigey" target="_blank" rel="noopener noreferrer"
+                 class="text-sm font-medium text-sage hover:text-slateInk underline underline-offset-4">
+                Réserver →
+              </a>
+            </div>
+          </div>
+
+          <!-- Formule 5 -->
+          <div class="bg-white rounded-2xl p-7 border border-stone-200/90 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-semibold uppercase tracking-wider px-2.5 py-1 rounded-md bg-sand text-slateInk">05 • Récupération</span>
+                <span class="text-xs font-medium text-slateMuted">30 min</span>
+              </div>
+              <h3 class="mt-3 text-xl font-semibold text-slateInk">Séance de récupération</h3>
+              <p class="mt-2 text-sm text-slateMuted leading-relaxed">
+                Massage de récupération, pressothérapie, mobilité articulaire et étirements adaptés.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-stone-100 flex items-center justify-between">
+              <span class="text-2xl font-semibold text-slateInk">35 €</span>
+              <a href="https://www.doctolib.fr/masseur-kinesitherapeute/perpignan/romain-bigey" target="_blank" rel="noopener noreferrer"
+                 class="text-sm font-medium text-sage hover:text-slateInk underline underline-offset-4">
+                Réserver →
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Déplacements à domicile -->
+      <div class="mt-8 rounded-2xl bg-sand p-6 md:p-7 border border-stone-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <p class="text-sm font-semibold text-slateInk">Séances à domicile (Perpignan et alentours)</p>
+          <p class="text-sm text-slateMuted mt-1">
+            Déplacements possibles sur demande selon votre secteur géographique (supplément à partir de <strong class="text-slateInk font-medium">20 €</strong>).
+          </p>
+        </div>
+        <a href="https://www.doctolib.fr/masseur-kinesitherapeute/perpignan/romain-bigey" target="_blank" rel="noopener noreferrer"
+           class="shrink-0 inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-white border border-stone-300 hover:border-slateInk text-sm font-medium text-slateInk transition-colors">
+          Demander un créneau
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- INFOS PRATIQUES & ACCÈS CABINET -->
+  <section id="infos" class="py-24 px-6 bg-sand/70 border-t border-stone-200/70">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      
+      <div class="lg:col-span-6">
+        <span class="text-xs font-semibold uppercase tracking-[0.18em] text-sage">Infos Pratiques</span>
+        <h2 class="mt-3 text-3xl md:text-4xl font-semibold tracking-tight text-slateInk">
+          Vous accueillir au cabinet à <span class="font-editorial italic font-normal text-sage">Perpignan</span>
+        </h2>
+
+        <div class="mt-8 space-y-6">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wider text-slateMuted">Adresse du cabinet</p>
+            <p class="mt-1 text-lg font-medium text-slateInk">4 Rue Charles Fabry, 66000 Perpignan</p>
+            <p class="text-sm text-slateMuted mt-0.5">Accès facile et stationnement à proximité.</p>
+          </div>
+
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wider text-slateMuted">Consultations</p>
+            <p class="mt-1 text-base text-slateInk">Sur rendez-vous uniquement — Au cabinet ou à domicile</p>
+          </div>
+
+          <div class="pt-4 flex flex-wrap gap-4">
+            <a href="https://www.doctolib.fr/masseur-kinesitherapeute/perpignan/romain-bigey" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2.5 bg-sage hover:bg-slateInk text-white font-medium px-7 py-3.5 rounded-full transition-all shadow-sm">
+              <span>Prendre rendez-vous sur Doctolib</span>
+            </a>
+            <a href="https://maps.google.com/?q=4+Rue+Charles+Fabry+66000+Perpignan" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full border border-stone-300 hover:border-slateInk text-sm font-medium text-slateInk transition-colors">
+              <span>Itinéraire Google Maps</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6">
+        <div class="rounded-2xl overflow-hidden border border-stone-200/90 shadow-sm bg-white h-80 md:h-96">
+          <iframe
+            title="Plan d'accès cabinet Romain Bigey Perpignan"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=2.8780%2C42.6830%2C2.9120%2C42.7030&amp;layer=mapnik&amp;marker=42.6930%2C2.8950"
+            class="w-full h-full border-0"
+            loading="lazy">
+          </iframe>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER MINIMALISTE -->
+  <footer class="py-12 px-6 bg-linen border-t border-stone-200/80">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slateMuted">
+      <div>
+        <span class="font-semibold text-slateInk">Romain Bigey</span> — Masseur-Kinésithérapeute D.E. • Perpignan
+      </div>
+      <div class="flex items-center gap-6">
+        <a href="#presentation" class="hover:text-slateInk transition-colors">Présentation</a>
+        <a href="#honoraires" class="hover:text-slateInk transition-colors">Tarifs</a>
+        <a href="https://www.doctolib.fr/masseur-kinesitherapeute/perpignan/romain-bigey" target="_blank" rel="noopener noreferrer" class="text-sage font-medium hover:underline">Doctolib</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
